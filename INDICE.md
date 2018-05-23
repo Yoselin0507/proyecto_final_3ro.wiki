@@ -2,7 +2,7 @@
       1. PORTADA
       2. CÓDIGO DE ÉTICA Y CONDUCTA
       3. INTRODUCCIÓN
-      4. [ANTECEDENTES](https://github.com/Yoselin0507/proyecto_final_3ro/wiki)[ANTECEDENTES]
+      4. [ANTECEDENTES](https://github.com/Yoselin0507/proyecto_final_3ro)[ANTECEDENTES]
       5. ATRIBUTOS
       6. MISIÓN Y VISIÓN
       7. ESTRUCTURA ORGÁNICA
