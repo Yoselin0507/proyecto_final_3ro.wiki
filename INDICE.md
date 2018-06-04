@@ -1,5 +1,5 @@
 # INDICE
-      1. [PORTADA]PORTADA(https://github.com/Yoselin0507/proyecto_final_3ro/wiki/PORTADA/_edit)
+      1. [PORTADA][https://github.com/Yoselin0507/proyecto_final_3ro/wiki/PORTADA/_edit]
       2. CÓDIGO DE ÉTICA Y CONDUCTA
       3. INTRODUCCIÓN
       4. [ANTECEDENTES](https://github.com)
