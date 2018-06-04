@@ -1,8 +1,8 @@
 # INDICE
-      1. [PORTADA](https://github.com/Yoselin0507/proyecto_final_3ro/wiki/1.-PORTADA)
+      1. PORTADA
       2. CÓDIGO DE ÉTICA Y CONDUCTA
       3. INTRODUCCIÓN
-      4. [ANTECEDENTES](https://github.com)
+      4. ANTECEDENTES
       5. ATRIBUTOS
       6. MISIÓN Y VISIÓN
       7. ESTRUCTURA ORGÁNICA
