@@ -16,9 +16,9 @@ INTRODUCCIÓN
 El presente trabajo busca dar solución a ciertas problemáticas presentes en la papelería ”WISMAR” la cual ofrece artículos de papelería, cosas para trabajos escolares o del hogar, cuenta con servicio de internet, copias e impresiones, etc. En este negocio se han presentado dificultades en el manejo de dinero debido a que no se lleva registro de varias actividades tales como ventas, proceso de reabastecimiento, compras e inventario.
 El objetivo de este proyecto es  crear un sistema que cubra las necesidades que tenga el establecimiento, las cuales podrían llegar a ser, control de la nómina, registro de ventas, control de proveedores, etc.
 Por lo tanto se han hecho una  propuesta  de solución para esas situaciones, la primera propuesta hecha y la que se recomienda más consiste en realizar el sistema de registro en el lenguaje de programación Java el cual fue seleccionado debido a que es multiplataforma y puede ser implementado en distintos sistemas operativos, y no requiere la adquisición de alguna licencia.
-
 *** 
 ANTECEDENTES
+***
 La papelería  “WISMAR”, ubicada en Camino Ahuehuetitla, reforma la presa Tulancingo Hidalgo, a nombre de Adriana López Romero, la cual fue adquirida por la misma en el año 2014, es una papelería  donde se pueden adquirir desde artículos escolares hasta regalos y novedades, el método que utiliza para pagar a los empleados es separar los sueldos del  día y  acumularlos así al término de la semana pagar a sus empleados.
 ***
  
